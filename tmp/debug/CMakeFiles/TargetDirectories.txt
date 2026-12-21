@@ -1,9 +1,0 @@
-D:/cloud/projects/aitranslator/tmp/debug/CMakeFiles/AITranslator.dir
-D:/cloud/projects/aitranslator/tmp/debug/CMakeFiles/edit_cache.dir
-D:/cloud/projects/aitranslator/tmp/debug/CMakeFiles/rebuild_cache.dir
-D:/cloud/projects/aitranslator/tmp/debug/CMakeFiles/list_install_components.dir
-D:/cloud/projects/aitranslator/tmp/debug/CMakeFiles/install.dir
-D:/cloud/projects/aitranslator/tmp/debug/CMakeFiles/install/local.dir
-D:/cloud/projects/aitranslator/tmp/debug/CMakeFiles/install/strip.dir
-D:/cloud/projects/aitranslator/tmp/debug/CMakeFiles/AITranslator_autogen_timestamp_deps.dir
-D:/cloud/projects/aitranslator/tmp/debug/CMakeFiles/AITranslator_autogen.dir

@@ -1,4 +1,4 @@
-*.exe
+tmp/
 build/
 *.user
 *.user.*
