@@ -1,0 +1,21 @@
+# ninja log v6
+10	1537	8059163615451389	AITranslator_autogen/timestamp	a744695a7d31cd26
+10	1537	8059163615451389	AITranslator_autogen/mocs_compilation.cpp	a744695a7d31cd26
+1838	5059	8059163619344272	CMakeFiles/AITranslator.dir/outputwidget.cpp.obj	315c18cf29a379e1
+10	1537	8059163615451389	D:/cloud/projects/aitranslator/tmp/release/AITranslator_autogen/timestamp	a744695a7d31cd26
+10	1537	8059163615451389	D:/cloud/projects/aitranslator/tmp/release/AITranslator_autogen/mocs_compilation.cpp	a744695a7d31cd26
+1807	6538	8059163619043219	CMakeFiles/AITranslator.dir/AITranslator_autogen/mocs_compilation.cpp.obj	184b85bb78af843d
+1923	2108	8059163620196173	CMakeFiles/AITranslator.dir/project_info.rc.obj	5ce73c6d693fa125
+1550	1807	8059163618917554	AITranslator_autogen/EWIEGA46WW/qrc_resource.cpp	adf25dd2f5e3e83e
+1550	1807	8059163618917554	D:/cloud/projects/aitranslator/tmp/release/AITranslator_autogen/EWIEGA46WW/qrc_resource.cpp	adf25dd2f5e3e83e
+1884	5063	8059163619778668	CMakeFiles/AITranslator.dir/hotkeywidget.cpp.obj	e31ebad65da26933
+1858	6417	8059163619535839	CMakeFiles/AITranslator.dir/screencapture.cpp.obj	db342a7ea21001f1
+1848	6433	8059163619417135	CMakeFiles/AITranslator.dir/floatingwindow.cpp.obj	3d55efb82bbff61a
+1897	6436	8059163619925761	CMakeFiles/AITranslator.dir/QHotkey/qhotkey.cpp.obj	ac5e50c928d5d7c1
+1871	6438	8059163619657655	CMakeFiles/AITranslator.dir/appsettings.cpp.obj	41f0d50c6ef0b641
+1828	6439	8059163619233295	CMakeFiles/AITranslator.dir/openrouterclient.cpp.obj	a40d5ae5ac02b437
+1813	6443	8059163619093423	CMakeFiles/AITranslator.dir/main.cpp.obj	77953bd938d2b26
+1909	6446	8059163620026977	CMakeFiles/AITranslator.dir/QHotkey/qhotkey_win.cpp.obj	35aa529f5c03f8ee
+1820	6696	8059163619128938	CMakeFiles/AITranslator.dir/mainwindow.cpp.obj	37bc713bf1683d1b
+1937	10805	8059163620330965	CMakeFiles/AITranslator.dir/AITranslator_autogen/EWIEGA46WW/qrc_resource.cpp.obj	7439c320f39144fa
+10805	14797	8059163709028271	D:/cloud/projects/AI Translator - old/AITranslator_f/windows/release/AITranslator.exe	a063044617aeea4c

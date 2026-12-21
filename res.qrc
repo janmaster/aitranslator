@@ -1,0 +1,16 @@
+<RCC>
+    <qresource prefix="/">
+        <file>png/close.png</file>
+        <file>png/notepad.ico</file>
+        <file>png/notepad.png</file>
+        <file>png/write.png</file>
+        <file>prompts/Answer.txt</file>
+        <file>prompts/Describe image.txt</file>
+        <file>prompts/OCR.txt</file>
+        <file>prompts/Translate to De.txt</file>
+        <file>prompts/Translate to En.txt</file>
+        <file>prompts/Translate to En, Fr, De, Ru.txt</file>
+        <file>prompts/Translate to Fr.txt</file>
+        <file>prompts/Translate to Ru.txt</file>
+    </qresource>
+</RCC>

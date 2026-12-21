@@ -1,0 +1,31 @@
+{
+	"BUILD_DIR" : "D:/cloud/projects/aitranslator/tmp/debug/AITranslator_autogen",
+	"CMAKE_BINARY_DIR" : "D:/cloud/projects/aitranslator/tmp/debug",
+	"CMAKE_CURRENT_BINARY_DIR" : "D:/cloud/projects/aitranslator/tmp/debug",
+	"CMAKE_CURRENT_SOURCE_DIR" : "D:/cloud/projects/AI Translator - old/AITranslator_f",
+	"CMAKE_SOURCE_DIR" : "D:/cloud/projects/AI Translator - old/AITranslator_f",
+	"CROSS_CONFIG" : false,
+	"GENERATOR" : "Ninja",
+	"INCLUDE_DIR" : "D:/cloud/projects/aitranslator/tmp/debug/AITranslator_autogen/include",
+	"INPUTS" : 
+	[
+		"D:/cloud/projects/AI Translator - old/AITranslator_f/png/notepad.png",
+		"D:/cloud/projects/AI Translator - old/AITranslator_f/png/write.png",
+		"D:/cloud/projects/AI Translator - old/AITranslator_f/png/close.png",
+		"D:/cloud/projects/AI Translator - old/AITranslator_f/prompt/image.prompt",
+		"D:/cloud/projects/AI Translator - old/AITranslator_f/prompt/answer.prompt",
+		"D:/cloud/projects/AI Translator - old/AITranslator_f/prompt/ocr.prompt",
+		"D:/cloud/projects/AI Translator - old/AITranslator_f/prompt/text.prompt"
+	],
+	"LOCK_FILE" : "D:/cloud/projects/aitranslator/tmp/debug/CMakeFiles/AITranslator_autogen.dir/AutoRcc_resource_EWIEGA46WW_Lock.lock",
+	"MULTI_CONFIG" : false,
+	"OPTIONS" : [ "--no-zstd", "-name", "resource" ],
+	"OUTPUT_CHECKSUM" : "EWIEGA46WW",
+	"OUTPUT_NAME" : "qrc_resource.cpp",
+	"RCC_EXECUTABLE" : "C:/Qt/6.9.1/mingw_64/bin/rcc.exe",
+	"RCC_LIST_OPTIONS" : [ "--list" ],
+	"SETTINGS_FILE" : "D:/cloud/projects/aitranslator/tmp/debug/CMakeFiles/AITranslator_autogen.dir/AutoRcc_resource_EWIEGA46WW_Used.txt",
+	"SOURCE" : "D:/cloud/projects/AI Translator - old/AITranslator_f/resource.qrc",
+	"USE_BETTER_GRAPH" : true,
+	"VERBOSITY" : 0
+}

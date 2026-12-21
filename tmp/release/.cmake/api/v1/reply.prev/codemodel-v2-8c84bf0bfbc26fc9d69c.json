@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Release-dd2845bd807b0bcea20c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Release",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "aitranslator",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "AITranslator::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-AITranslator-Release-3a8e4128b0d7ce2e13ac.json",
+					"name" : "AITranslator",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "AITranslator_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-AITranslator_autogen-Release-5ee2dda3ced7b14b4754.json",
+					"name" : "AITranslator_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "AITranslator_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-AITranslator_autogen_timestamp_deps-Release-6c2ee314c27087612595.json",
+					"name" : "AITranslator_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "D:/cloud/projects/aitranslator/tmp/release",
+		"source" : "D:/cloud/projects/AI Translator - old/AITranslator_f"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}
